@@ -201,7 +201,7 @@ Through this project, I learned:
 
 Anmol Janmejay
 
-ECE Graduate | Aspiring AI/ML Engineer | Full Stack Developer
+ECE Graduate | Aspiring AI/ML Engineer | Data Analyst
 
 ---
 
